@@ -1,7 +1,9 @@
 # DOI to PMID lookup
 
 ## Short info
-In this project a shell script is developed which is able to retrieve PubMed IDs via the Entrez Direct E-Utilities using the DOI. 
+This project is discontinued as of December 2026. It has a browser-based successor, [UID Swap](https://maelphes.github.io/uid-swap/). Paste your DOIs, PMIDs and PMCIDs, pick the identifier you want back, and get the result without installing anything. [Source code](https://github.com/Maelphes/uid-swap).
+
+Originally, in this project a shell script was developed which is able to retrieve PubMed IDs via the Entrez Direct E-Utilities using the DOI. 
 
 ## Detailed info
 doi2pmid.sh is a shell script which reads Digital Object Identifiers (DOI) from an input file. 
